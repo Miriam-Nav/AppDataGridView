@@ -50,18 +50,25 @@ namespace AppDataGridView
 
         private void EditarIngresos() {
 
-            //Selecciono una fila
+            // Comprueba que un paciente se ha seleccionado
             if (dgvPacientes.CurrentRow == null)
             {
                 MessageBox.Show("Selecciona un paciente para editar sus ingresos.");
             }
             else
             {
+                // Guarda el indice de la fila deleccionada.
                 int index = dgvPacientes.CurrentRow.Index;
-                // Pasar datos por parametros
+
+                // Llama al formulario de Ingresos
                 var frm = new FormIngresos();
+                // Pasa el paciente seleccionado por el indice al formulario de Ingresos
                 frm.paciente = pacientes[index];
+                // Muestra el formulario llamado
                 frm.ShowDialog();
+                // Refresca este formulario cuando el que se ha abierto se cierra 
+                RefrescarGrid();
+                Limpiar();
             }
         }
 
@@ -69,18 +76,25 @@ namespace AppDataGridView
 
             try
             {
-                //Selecciono una fila
+                // Comprueba que hay una fila seleccionada
                 if (dgvPacientes.CurrentRow == null)
                 {
                     MessageBox.Show("Selecciona una persona para editar.");
                 }
                 else
                 {
+                    // Guarda el indice seleccionado de la tabla
                     int index = dgvPacientes.CurrentRow.Index;
+
+                    // Extrae el paciente que corresponde al indice seleccionado
                     pacienteSeleccionado = pacientes[index];
+
+                    // Rellena los atributos del paciente con la información de los textBox
                     pacienteSeleccionado.Nombre = txtNombre.Text;
                     pacienteSeleccionado.Apellidos = txtApellidos.Text;
                     pacienteSeleccionado.Edad = int.Parse(txtEdad.Text);
+
+                    // Limpia los datos seleccionados
                     RefrescarGrid();
                     Limpiar();
                 }
@@ -88,13 +102,14 @@ namespace AppDataGridView
             }
             catch (Exception ex)
             {
+                // Mensaje de error
                 MessageBox.Show("Error al editar el formulario de ingresos: " + ex.Message,
                     "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
         private void dgvPacientes_SelectionChanged(object sender, EventArgs e)
         {
-            //A partir de la fila seleccionada rellena los textbox
+            //A partir de la fila seleccionada rellena los textBox con los datos del paciente
             if (dgvPacientes.CurrentRow != null)
             {
                 int index = dgvPacientes.CurrentRow.Index;

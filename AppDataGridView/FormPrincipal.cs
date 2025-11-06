@@ -74,13 +74,14 @@ namespace AppDataGridView
 
         private void Agregar() {
             try { 
+                // Comprobacion de que todos los datos necesarios han sido introducidos.
                 if (txtNombre.Text == "" || txtApellidos.Text == "" || txtEdad.Text == "")
                 {
                     MessageBox.Show("Por favor, rellena todos los campos correctamente antes de añadir el paciente.", "Campos incompletos", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 }
                 else
                 {
-                    //Añade el contenido de los textbox en una lista
+                    // Crea un Paciente con los datos de los textBox y lo añade a una lista
                     pacientes.Add(new Paciente { Id = contadorId++, Nombre = txtNombre.Text, Apellidos = txtApellidos.Text, Edad = int.Parse(txtEdad.Text) });
                     RefrescarGrid();
                 
@@ -89,6 +90,7 @@ namespace AppDataGridView
             }
             catch (Exception e)
             {
+                // Mensaje de error
                 MessageBox.Show("Error al agregar el paciente: " + e.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
@@ -97,60 +99,73 @@ namespace AppDataGridView
             try { 
                 if (dgvPersonas.CurrentRow != null)
                 {
-                    // Mostrar advertencia
-                    DialogResult respuesta = MessageBox.Show(
-                        "¿Seguro que deseas eliminar este paciente?",
-                        "Confirmar eliminación",
-                        MessageBoxButtons.YesNo,
-                        MessageBoxIcon.Warning
-                    );
+                    // Mostrar advertencia y guarda la respuesta en la variable "respuesta"
+                    DialogResult respuesta = MessageBox.Show( "¿Seguro que deseas eliminar este paciente?",
+                        "Confirmar eliminación", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
 
                     if (respuesta == DialogResult.Yes)
                     {
+                        // Guarda el indice seleccionado de la tabla
                         int indice = dgvPersonas.CurrentRow.Index;
+
+                        // Borra el paciente que corresponde a ese indice
                         pacientes.RemoveAt(indice);
+
+                        // Limpia las selecciones y los textBox
                         RefrescarGrid();
                         Limpiar();
                     }
                 }
                 else
                 {
+                    // Mensaje que salta cuando no hay persona seleccionada
                     MessageBox.Show("Selecciona una persona para eliminar.");
                 }
             }
             catch (Exception e)
             {
+                // Mensaje de error
                 MessageBox.Show("Error al eliminar el paciente: " + e.Message,
                     "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
         
         private void Editar() {
-
-            // Pasar datos por parametros
+            
+            // Llama al formulario de Pacientes
             var frm = new FormPaciente();
+            // Pasa la lista de los pacientes por parametros
             frm.pacientes = pacientes;
+            // Muestra el formulario llamado
             frm.ShowDialog();
+            // Refresca este formulario cuando el que se ha abierto se cierra 
+            RefrescarGrid();
+            Limpiar();
         }
 
         private void dgvPersonas_SelectionChanged(object sender, EventArgs e)
         {
-            //A partir de la fila seleccionada relleno los textbox
+            // Comprueba si hay fila seleccionada
             if (dgvPersonas.CurrentRow != null)
             {
+                // Guarda el indice de la fila.
                 int index = dgvPersonas.CurrentRow.Index;
+
+                // Comprueba que el indice esté dentro no sea mayor a la cantidad de pacientes
                 if (index < pacientes.Count)
                 {
+                    // Extrae el paciente que corresponde al indice seleccionado
                     Paciente pacienteSel = pacientes[index];
+
+                    // Rellena los textBox con los campos del paciente
                     txtNombre.Text = pacienteSel.Nombre;
                     txtApellidos.Text = pacienteSel.Apellidos;
                     txtEdad.Text = pacienteSel.Edad.ToString();
 
+                    // Muestra los ingresos del paciente en el dgvIngresos
                     dgvIngresos.DataSource = null;
                     dgvIngresos.DataSource = pacienteSel.Ingresos;
                 }
-                
-
             }
         }
 

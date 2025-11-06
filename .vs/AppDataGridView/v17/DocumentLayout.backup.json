@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Miriam\\Desktop\\DESARROLLO DE INTERFICIES\\Activitat 1. DataGridView\\AppDataGridView\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{53053EB9-5A12-400B-A5EB-81088CAF99E4}|AppDataGridView\\AppDataGridView.csproj|c:\\users\\miriam\\desktop\\desarrollo de interficies\\activitat 1. datagridview\\appdatagridview\\appdatagridview\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{53053EB9-5A12-400B-A5EB-81088CAF99E4}|AppDataGridView\\AppDataGridView.csproj|solutionrelative:appdatagridview\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{53053EB9-5A12-400B-A5EB-81088CAF99E4}|AppDataGridView\\AppDataGridView.csproj|C:\\Users\\Miriam\\Desktop\\DESARROLLO DE INTERFICIES\\Activitat 1. DataGridView\\AppDataGridView\\appdatagridview\\formingresos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53053EB9-5A12-400B-A5EB-81088CAF99E4}|AppDataGridView\\AppDataGridView.csproj|solutionrelative:appdatagridview\\formingresos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{53053EB9-5A12-400B-A5EB-81088CAF99E4}|AppDataGridView\\AppDataGridView.csproj|C:\\Users\\Miriam\\Desktop\\DESARROLLO DE INTERFICIES\\Activitat 1. DataGridView\\AppDataGridView\\appdatagridview\\formpaciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{53053EB9-5A12-400B-A5EB-81088CAF99E4}|AppDataGridView\\AppDataGridView.csproj|solutionrelative:appdatagridview\\formpaciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{53053EB9-5A12-400B-A5EB-81088CAF99E4}|AppDataGridView\\AppDataGridView.csproj|C:\\Users\\Miriam\\Desktop\\DESARROLLO DE INTERFICIES\\Activitat 1. DataGridView\\AppDataGridView\\appdatagridview\\formingresos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{53053EB9-5A12-400B-A5EB-81088CAF99E4}|AppDataGridView\\AppDataGridView.csproj|solutionrelative:appdatagridview\\formingresos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{53053EB9-5A12-400B-A5EB-81088CAF99E4}|AppDataGridView\\AppDataGridView.csproj|c:\\users\\miriam\\desktop\\desarrollo de interficies\\activitat 1. datagridview\\appdatagridview\\appdatagridview\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53053EB9-5A12-400B-A5EB-81088CAF99E4}|AppDataGridView\\AppDataGridView.csproj|solutionrelative:appdatagridview\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53053EB9-5A12-400B-A5EB-81088CAF99E4}|AppDataGridView\\AppDataGridView.csproj|C:\\Users\\Miriam\\Desktop\\DESARROLLO DE INTERFICIES\\Activitat 1. DataGridView\\AppDataGridView\\appdatagridview\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{53053EB9-5A12-400B-A5EB-81088CAF99E4}|AppDataGridView\\AppDataGridView.csproj|solutionrelative:appdatagridview\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{53053EB9-5A12-400B-A5EB-81088CAF99E4}|AppDataGridView\\AppDataGridView.csproj|C:\\Users\\Miriam\\Desktop\\DESARROLLO DE INTERFICIES\\Activitat 1. DataGridView\\AppDataGridView\\appdatagridview\\paciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -27,10 +31,6 @@
       "RelativeMoniker": "D:0:0:{53053EB9-5A12-400B-A5EB-81088CAF99E4}|AppDataGridView\\AppDataGridView.csproj|solutionrelative:appdatagridview\\formingresos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{53053EB9-5A12-400B-A5EB-81088CAF99E4}|AppDataGridView\\AppDataGridView.csproj|C:\\Users\\Miriam\\Desktop\\DESARROLLO DE INTERFICIES\\Activitat 1. DataGridView\\AppDataGridView\\appdatagridview\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{53053EB9-5A12-400B-A5EB-81088CAF99E4}|AppDataGridView\\AppDataGridView.csproj|solutionrelative:appdatagridview\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{53053EB9-5A12-400B-A5EB-81088CAF99E4}|AppDataGridView\\AppDataGridView.csproj|C:\\Users\\Miriam\\Desktop\\DESARROLLO DE INTERFICIES\\Activitat 1. DataGridView\\AppDataGridView\\appdatagridview\\formpaciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{53053EB9-5A12-400B-A5EB-81088CAF99E4}|AppDataGridView\\AppDataGridView.csproj|solutionrelative:appdatagridview\\formpaciente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
@@ -42,11 +42,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Ingreso.cs",
               "DocumentMoniker": "C:\\Users\\Miriam\\Desktop\\DESARROLLO DE INTERFICIES\\Activitat 1. DataGridView\\AppDataGridView\\AppDataGridView\\Ingreso.cs",
               "RelativeDocumentMoniker": "AppDataGridView\\Ingreso.cs",
@@ -54,12 +54,11 @@
               "RelativeToolTip": "AppDataGridView\\Ingreso.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAAiwBMAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-03T10:02:52.316Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-03T10:02:52.316Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Paciente.cs",
               "DocumentMoniker": "C:\\Users\\Miriam\\Desktop\\DESARROLLO DE INTERFICIES\\Activitat 1. DataGridView\\AppDataGridView\\AppDataGridView\\Paciente.cs",
               "RelativeDocumentMoniker": "AppDataGridView\\Paciente.cs",
@@ -67,18 +66,17 @@
               "RelativeToolTip": "AppDataGridView\\Paciente.cs",
               "ViewState": "AgIAABIAAAAAAAAAAAAowBcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-03T09:31:02.207Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-03T09:31:02.207Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "FormPrincipal.cs",
               "DocumentMoniker": "C:\\Users\\Miriam\\Desktop\\DESARROLLO DE INTERFICIES\\Activitat 1. DataGridView\\AppDataGridView\\AppDataGridView\\FormPrincipal.cs",
               "RelativeDocumentMoniker": "AppDataGridView\\FormPrincipal.cs",
               "ToolTip": "C:\\Users\\Miriam\\Desktop\\DESARROLLO DE INTERFICIES\\Activitat 1. DataGridView\\AppDataGridView\\AppDataGridView\\FormPrincipal.cs",
               "RelativeToolTip": "AppDataGridView\\FormPrincipal.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAYwDoAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAJAAAAAAAAAAAADwv6IAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-30T17:59:40.763Z",
               "EditorCaption": ""
@@ -91,27 +89,27 @@
               "RelativeDocumentMoniker": "AppDataGridView\\FormPaciente.cs",
               "ToolTip": "C:\\Users\\Miriam\\Desktop\\DESARROLLO DE INTERFICIES\\Activitat 1. DataGridView\\AppDataGridView\\AppDataGridView\\FormPaciente.cs",
               "RelativeToolTip": "AppDataGridView\\FormPaciente.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAA3wCUAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAABAAAAAAAAAAAAAYwCgAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-03T08:34:24.232Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "FormIngresos.cs",
               "DocumentMoniker": "C:\\Users\\Miriam\\Desktop\\DESARROLLO DE INTERFICIES\\Activitat 1. DataGridView\\AppDataGridView\\AppDataGridView\\FormIngresos.cs",
               "RelativeDocumentMoniker": "AppDataGridView\\FormIngresos.cs",
               "ToolTip": "C:\\Users\\Miriam\\Desktop\\DESARROLLO DE INTERFICIES\\Activitat 1. DataGridView\\AppDataGridView\\AppDataGridView\\FormIngresos.cs",
               "RelativeToolTip": "AppDataGridView\\FormIngresos.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAA1wCwAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAACkAAAAAAAAAAAAswDIAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-30T18:03:04.891Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 3,
               "Title": "FormPrincipal.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Miriam\\Desktop\\DESARROLLO DE INTERFICIES\\Activitat 1. DataGridView\\AppDataGridView\\AppDataGridView\\FormPrincipal.cs",
               "RelativeDocumentMoniker": "AppDataGridView\\FormPrincipal.cs",
@@ -135,7 +133,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "FormIngresos.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Miriam\\Desktop\\DESARROLLO DE INTERFICIES\\Activitat 1. DataGridView\\AppDataGridView\\AppDataGridView\\FormIngresos.cs",
               "RelativeDocumentMoniker": "AppDataGridView\\FormIngresos.cs",

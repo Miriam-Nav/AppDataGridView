@@ -1,0 +1,12 @@
+# Archivos y carpetas de Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.userprefs
+
+# Binarios y compilaciones
+bin/
+obj/
+Debug/
+Release/
