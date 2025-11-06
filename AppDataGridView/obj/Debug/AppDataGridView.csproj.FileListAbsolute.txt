@@ -1,0 +1,24 @@
+C:\Users\infor\source\repos\AppDataGridView\AppDataGridView\bin\Debug\AppDataGridView.exe.config
+C:\Users\infor\source\repos\AppDataGridView\AppDataGridView\bin\Debug\AppDataGridView.exe
+C:\Users\infor\source\repos\AppDataGridView\AppDataGridView\bin\Debug\AppDataGridView.pdb
+C:\Users\infor\source\repos\AppDataGridView\AppDataGridView\obj\Debug\AppDataGridView.csproj.AssemblyReference.cache
+C:\Users\infor\source\repos\AppDataGridView\AppDataGridView\obj\Debug\AppDataGridView.Form1.resources
+C:\Users\infor\source\repos\AppDataGridView\AppDataGridView\obj\Debug\AppDataGridView.Properties.Resources.resources
+C:\Users\infor\source\repos\AppDataGridView\AppDataGridView\obj\Debug\AppDataGridView.csproj.GenerateResource.cache
+C:\Users\infor\source\repos\AppDataGridView\AppDataGridView\obj\Debug\AppDataGridView.csproj.CoreCompileInputs.cache
+C:\Users\infor\source\repos\AppDataGridView\AppDataGridView\obj\Debug\AppDataGridView.exe
+C:\Users\infor\source\repos\AppDataGridView\AppDataGridView\obj\Debug\AppDataGridView.pdb
+C:\Users\infor\source\repos\AppDataGridView\AppDataGridView\obj\Debug\AppDataGridView.exe.config
+C:\Users\Miriam\Desktop\DESARROLLO DE INTERFICIES\Activitat 1. DataGridView\AppDataGridView\AppDataGridView\bin\Debug\AppDataGridView.exe.config
+C:\Users\Miriam\Desktop\DESARROLLO DE INTERFICIES\Activitat 1. DataGridView\AppDataGridView\AppDataGridView\bin\Debug\AppDataGridView.exe
+C:\Users\Miriam\Desktop\DESARROLLO DE INTERFICIES\Activitat 1. DataGridView\AppDataGridView\AppDataGridView\bin\Debug\AppDataGridView.pdb
+C:\Users\Miriam\Desktop\DESARROLLO DE INTERFICIES\Activitat 1. DataGridView\AppDataGridView\AppDataGridView\obj\Debug\AppDataGridView.csproj.AssemblyReference.cache
+C:\Users\Miriam\Desktop\DESARROLLO DE INTERFICIES\Activitat 1. DataGridView\AppDataGridView\AppDataGridView\obj\Debug\AppDataGridView.FormPrincipal.resources
+C:\Users\Miriam\Desktop\DESARROLLO DE INTERFICIES\Activitat 1. DataGridView\AppDataGridView\AppDataGridView\obj\Debug\AppDataGridView.FormIngresos.resources
+C:\Users\Miriam\Desktop\DESARROLLO DE INTERFICIES\Activitat 1. DataGridView\AppDataGridView\AppDataGridView\obj\Debug\AppDataGridView.FormPaciente.resources
+C:\Users\Miriam\Desktop\DESARROLLO DE INTERFICIES\Activitat 1. DataGridView\AppDataGridView\AppDataGridView\obj\Debug\AppDataGridView.Properties.Resources.resources
+C:\Users\Miriam\Desktop\DESARROLLO DE INTERFICIES\Activitat 1. DataGridView\AppDataGridView\AppDataGridView\obj\Debug\AppDataGridView.csproj.GenerateResource.cache
+C:\Users\Miriam\Desktop\DESARROLLO DE INTERFICIES\Activitat 1. DataGridView\AppDataGridView\AppDataGridView\obj\Debug\AppDataGridView.csproj.CoreCompileInputs.cache
+C:\Users\Miriam\Desktop\DESARROLLO DE INTERFICIES\Activitat 1. DataGridView\AppDataGridView\AppDataGridView\obj\Debug\AppDataGridView.exe
+C:\Users\Miriam\Desktop\DESARROLLO DE INTERFICIES\Activitat 1. DataGridView\AppDataGridView\AppDataGridView\obj\Debug\AppDataGridView.pdb
+C:\Users\Miriam\Desktop\DESARROLLO DE INTERFICIES\Activitat 1. DataGridView\AppDataGridView\AppDataGridView\obj\Debug\AppDataGridView.exe.config
